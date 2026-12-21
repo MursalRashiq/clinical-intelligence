@@ -10,10 +10,6 @@ const TimeSlotSchema = new Schema(
       unique: true,
       sparse: true,
     },
-    date: {
-      type: Date,
-      required: false,
-    },
     startDate: {
       type: Date,
       required: false,
@@ -191,6 +187,19 @@ DoctorScheduleSchema.pre('save', async function (next) {
     for (const daySchedule of this.weeklySchedule) {
       if (daySchedule.slots) {
         for (const slot of daySchedule.slots) {
+          if (!slot.customId) {
+            slot.customId = IDGenerator.generateSlotId();
+          }
+        }
+      }
+    }
+  }
+
+  // Specific Date Slots
+  if (this.specificDateSlots) {
+    for (const specificDate of this.specificDateSlots) {
+      if (specificDate.slots) {
+        for (const slot of specificDate.slots) {
           if (!slot.customId) {
             slot.customId = IDGenerator.generateSlotId();
           }

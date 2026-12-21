@@ -483,7 +483,7 @@ function AddSlotModal({ onClose, onSuccess }: { onClose: () => void; onSuccess: 
           onSuccess(); onClose();
         } else { toast.error(result?.message || "Failed to add slots"); }
       } else {
-        const result = await doctorService.addSpecificDateSlots({
+        const result = await doctorService.createSpecificDateSlots({
           date: specificDate, startTime, endTime
         });
         if (result?.data?.success || result?.success) {

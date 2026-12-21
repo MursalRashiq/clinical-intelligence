@@ -524,6 +524,8 @@ export class AppointmentService implements IAppointmentService {
         session,
       );
 
+      
+
       if (appointment.paymentStatus === PAYMENT_STATUS.PAID) {
         const totalFee = appointment.consultationFees;
         const doctor = await this._doctorRepository.findById(
@@ -558,6 +560,7 @@ export class AppointmentService implements IAppointmentService {
           session,
         );
       }
+
 
       if (appointment.slotId) {
         const startTime = parseAppointmentTime(appointment.appointmentTime);

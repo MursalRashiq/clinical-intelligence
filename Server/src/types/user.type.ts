@@ -23,4 +23,17 @@ export interface IUser {
   updatedAt?: Date;
 }
 
+export interface DoctorFilter {
+  isActive: boolean;
+  verificationStatus: string;
+
+  specialty?: string;
+  search?: string;
+  hasSlots?: boolean;
+
+  minRating?: number;
+
+  sort?: Record<string, 1 | -1>;
+}
+
 export type IUserDocument = IUser & Document<Types.ObjectId>;

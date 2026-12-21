@@ -28,8 +28,7 @@ export class SlotController implements ISlotController {
       if (!userId) {
         throw new AppError(MESSAGES.UNAUTHORIZED, STATUS.UNAUTHORIZED);
       }
-      console.log('slot controller hit create schedule');
-
+      
       // If schedule already exists and doctor is adding recurring slots, merge via addRecurringSlots
       if (req.body.days && Array.isArray(req.body.days)) {
         const existingSchedule =

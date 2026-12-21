@@ -1889,3 +1889,569 @@
 [2026-06-04T04:59:24.296Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
 [2026-06-04T05:04:39.166Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
 [2026-06-04T05:04:39.385Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:10:12.385Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:10:12.391Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:10:12.577Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:10:12.608Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:10:18.915Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:10:18.927Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:10:19.032Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:10:19.072Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:10:22.368Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:10:22.502Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:11:55.334Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:11:55.336Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:11:55.367Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:11:55.638Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:11:55.648Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:11:55.664Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:12:05.855Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:12:05.925Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:12:06.137Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:12:06.215Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:12:41.316Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:12:41.476Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:13:20.299Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:13:22.263Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:14:09.659Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:14:09.780Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:25:25.576Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:25:25.597Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:25:25.580Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:25:25.780Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:25:25.798Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:25:25.826Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:25:33.170Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:25:33.357Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:40:33.719Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:40:33.893Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:40:40.233Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:40:40.257Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:40:40.375Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:40:40.814Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:40:40.848Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:40:40.897Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:40:44.093Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:40:44.096Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:40:44.329Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:40:44.345Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:41:30.840Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:41:30.988Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:41:45.826Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:41:45.829Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:41:45.832Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:41:45.951Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:41:45.966Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:41:46.039Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:41:59.976Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:41:59.983Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:41:59.987Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:42:00.159Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:42:00.170Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:42:00.188Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:42:29.160Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:42:29.162Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:42:29.347Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-04"}
+[2026-06-04T09:42:29.349Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-04"}
+[2026-06-04T09:43:02.748Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:43:02.750Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:43:02.756Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:02.918Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:43:02.980Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:43:03.003Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:06.541Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:43:06.549Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:43:06.565Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:06.694Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:43:06.796Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:43:06.842Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:49.463Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:49.696Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:52.276Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:43:52.499Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:01.998Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:02.269Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:03.106Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:03.351Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:04.646Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:44:04.651Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:44:04.656Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:05.431Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-04"}
+[2026-06-04T09:44:05.433Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-04"}
+[2026-06-04T09:44:05.439Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:45:25.894Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:45:26.337Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:46:44.105Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:46:44.294Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:46:49.107Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-05"}
+[2026-06-04T09:47:35.676Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:47:35.868Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:47:51.416Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:47:51.566Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:48:49.803Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:48:49.992Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:48:56.748Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:48:56.903Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:49:36.144Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:49:36.259Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:49:38.519Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-05"}
+[2026-06-04T09:49:49.032Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:52:10.936Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:52:11.118Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:52:16.319Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:52:16.518Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:54:18.688Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:54:18.815Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-04"}
+[2026-06-04T09:58:26.926Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T09:58:27.130Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T11:38:21.057Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-04T11:38:21.218Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-06T16:38:51.577Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T11:59:16.199Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T11:59:16.447Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T11:59:26.044Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T11:59:26.306Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:00:38.203Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:00:38.559Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:00:43.605Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:00:43.750Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:08:25.284Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:08:25.419Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:13:52.073Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:13:52.342Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:14:00.874Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:14:01.015Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:04.342Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:04.499Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:13.425Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:13.596Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:56.299Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:17:56.420Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:18:01.432Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T12:18:01.564Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:50:15.497Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:50:16.705Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:50:42.540Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:50:42.916Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:51:03.193Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:51:03.484Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:51:26.561Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:51:27.380Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:51:58.576Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:51:59.911Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:52:04.643Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:57:49.810Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:57:50.028Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:58:33.168Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:58:34.884Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:58:41.556Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T14:58:51.758Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:58:52.288Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:59:38.574Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T14:59:38.931Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:00:19.969Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T15:00:20.725Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-12"}
+[2026-06-12T15:12:06.307Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:12:07.030Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:12:33.847Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:12:35.222Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:13:45.844Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:13:46.349Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:14:18.331Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:14:20.631Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:16:56.131Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:16:57.958Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:25:11.131Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:25:55.421Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:25:58.003Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:26:56.409Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-12T15:26:59.057Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:11:24.698Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:11:24.986Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:01.167Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:11.643Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:15.554Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:17.876Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:20.145Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:23.007Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:25.132Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:12:44.695Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:13:17.023Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:13:17.526Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:14:08.099Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:14:11.035Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:14:13.317Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:14:15.465Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:14:17.561Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:25:24.050Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:28:11.315Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:28:12.196Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:33.011Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:35.940Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:38.252Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:40.621Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:42.706Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:29:44.711Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:30:17.955Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T13:30:19.289Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:06.093Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:08.557Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:11.409Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:13.733Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:16.107Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:19.401Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:57.206Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:18:58.116Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:25.324Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:29.421Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:33.824Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:37.850Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:41.924Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:26:45.796Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T14:27:04.636Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:23:45.321Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:23:46.207Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:26:24.765Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:26:25.952Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:26:57.216Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T16:26:57.427Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T21:42:20.135Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-13T21:42:20.323Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-16T05:44:47.437Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-16T05:44:47.781Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-16T05:45:43.700Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-16T05:45:45.374Z] [DEBUG] [DoctorService] Fetching schedule by user ID {"userId":"6a005c47c0279ccc27c97e3a"}
+[2026-06-16T07:24:05.632Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T07:24:05.634Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T07:24:05.643Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T07:24:05.785Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T07:24:05.791Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T07:24:05.827Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T07:24:05.866Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T07:24:05.919Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T07:24:06.090Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T07:24:06.166Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T07:33:11.405Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T07:33:11.422Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T07:33:11.437Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T07:33:11.452Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T07:33:11.757Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T07:33:11.765Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T07:33:11.781Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T07:33:11.981Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T07:33:11.997Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T07:33:11.998Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:10:06.821Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:10:06.823Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:10:06.826Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:10:07.210Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:10:07.220Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:10:07.224Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:10:07.508Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:10:07.687Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:10:07.974Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:10:08.040Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:10:53.662Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:10:53.891Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:11:40.568Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:11:40.597Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:11:40.644Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:11:40.682Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:11:40.702Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:11:40.842Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:11:40.844Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:11:40.849Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:11:40.847Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:11:40.865Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:11:50.187Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:11:50.406Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:12:05.360Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:12:05.390Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:12:05.452Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:12:05.571Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:12:05.607Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:12:06.126Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:12:06.176Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:12:06.273Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:12:06.225Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:12:06.319Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:12:13.473Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:12:13.476Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:12:13.482Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:12:13.484Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:12:13.485Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:12:13.619Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:12:13.621Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:12:13.647Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:12:13.651Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:12:13.652Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:17.783Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:17.786Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:17.789Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:17.792Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:13:17.790Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:18.232Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:18.234Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:13:18.258Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:18.266Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:18.392Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:39.476Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:39.478Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:39.481Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:13:39.483Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:39.484Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:39.623Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:13:39.626Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:39.628Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:39.651Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:39.662Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:50.994Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:51.000Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:51.004Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:13:51.006Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:51.008Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:51.488Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:13:51.490Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:13:51.502Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:13:51.503Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:13:51.545Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:18:32.277Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:18:32.300Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:18:32.302Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:18:32.303Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:18:32.306Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:18:32.676Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:18:32.681Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:18:32.684Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:18:32.690Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:18:32.702Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:21:03.431Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:21:03.456Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:21:03.462Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:03.465Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:21:03.469Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:21:03.736Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:21:03.741Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:21:03.759Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:03.765Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:21:03.829Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:21:13.739Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:13.758Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:21:13.926Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:13.929Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:21:28.148Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:28.197Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:21:28.291Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:21:28.780Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:03.822Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:03.841Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:03.850Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:04.036Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:04.053Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:04.087Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:24.800Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:24.803Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:24.807Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:25.020Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:25.022Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:25.027Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:30.744Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:30.746Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:30.751Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:30.762Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:30.763Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:31.153Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:31.162Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:31.177Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:31.179Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:31.209Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:41.067Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:41.095Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:41.101Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:41.118Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:41.146Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:41.505Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:41.618Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:41.639Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:41.638Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:41.641Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:44.046Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:44.062Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:44.091Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:44.097Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:44.101Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:22:44.686Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:22:44.712Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:22:44.734Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:22:44.742Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:22:44.815Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:33:11.776Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:33:11.794Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:33:11.807Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:33:11.906Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:33:11.909Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T08:33:11.936Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T08:33:11.962Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T08:33:11.976Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T08:33:12.049Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T08:33:12.054Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:23:24.598Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:23:24.601Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:23:24.610Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:23:24.634Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:23:24.649Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:23:24.964Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:23:24.985Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:23:24.992Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:23:24.998Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:23:25.014Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:23:37.405Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:23:37.407Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:23:37.409Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:23:37.426Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:23:37.429Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:23:37.676Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:23:37.692Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:23:37.720Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:23:37.721Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:23:37.737Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:24:17.795Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:24:17.811Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:24:17.815Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:24:17.820Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:24:17.842Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:24:18.490Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:24:18.509Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:24:18.525Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:24:18.577Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:24:18.693Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:25:40.790Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:25:40.796Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:25:40.800Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:25:40.802Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:25:40.799Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:25:41.039Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:25:41.163Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:25:41.213Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:25:41.218Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:25:41.274Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:28:59.092Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:28:59.155Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:28:59.161Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:28:59.165Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:28:59.181Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:28:59.341Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:28:59.385Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:28:59.395Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:28:59.408Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:28:59.412Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:30:43.284Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:30:43.286Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:30:43.289Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:30:43.572Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:30:43.606Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:30:43.614Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:30:43.695Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:30:43.704Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:30:44.013Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:30:44.017Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:33:30.672Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:33:30.703Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:33:30.731Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:33:30.735Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:33:30.737Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T09:33:30.980Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T09:33:31.014Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T09:33:31.018Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T09:33:31.031Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T09:33:31.061Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T10:56:33.181Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T10:56:33.156Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T10:56:33.164Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T10:56:33.317Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T10:56:33.725Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-16"}
+[2026-06-16T10:56:33.736Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-16"}
+[2026-06-16T10:56:33.741Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-16"}
+[2026-06-16T10:56:33.761Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-16"}
+[2026-06-16T10:56:33.941Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-16T10:56:34.316Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-16"}
+[2026-06-19T04:38:45.327Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:38:45.449Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:38:45.507Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:38:45.681Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:38:45.607Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:38:46.271Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:38:46.299Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:38:46.330Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:38:46.343Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:38:46.373Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:38:57.587Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:38:57.589Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:38:57.603Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:38:57.593Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:38:57.605Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:38:57.792Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:38:57.827Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:38:57.835Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:38:57.843Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:38:57.856Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:41:54.038Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:41:54.074Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:41:54.112Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:41:54.178Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:41:54.227Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:41:55.008Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:41:55.057Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:41:55.075Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:41:55.144Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:41:55.197Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:48:58.624Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:48:58.689Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:48:58.705Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:48:58.735Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:48:58.739Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T04:48:59.241Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T04:48:59.273Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T04:48:59.358Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T04:48:59.388Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T04:48:59.405Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:00:30.638Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:00:30.642Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:00:30.646Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:00:30.651Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:00:30.890Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:00:30.947Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:00:30.949Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:00:30.957Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:00:31.216Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:00:31.571Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:00:40.402Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:00:40.409Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:00:40.412Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:00:40.422Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:00:40.425Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:00:40.809Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:00:40.811Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:00:40.812Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:00:40.817Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:00:40.882Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:02:48.652Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:02:48.655Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:02:48.668Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:02:48.670Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:02:48.657Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:02:48.817Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:02:48.819Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:02:48.852Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:02:48.877Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:02:48.880Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:17:39.510Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:17:39.519Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:17:39.524Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:17:39.527Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:17:39.539Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}
+[2026-06-19T05:17:39.726Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a005c47c0279ccc27c97e3b","date":"2026-06-19"}
+[2026-06-19T05:17:39.737Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fcbd69340a9798982f71c4","date":"2026-06-19"}
+[2026-06-19T05:17:39.750Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a0e864714a934ce13c88fa2","date":"2026-06-19"}
+[2026-06-19T05:17:39.756Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"69fdfc106006f1ac95beb0ec","date":"2026-06-19"}
+[2026-06-19T05:17:39.773Z] [DEBUG] [DoctorService] Getting available slots {"doctorId":"6a04990a08c1cdf3f6d8df53","date":"2026-06-19"}

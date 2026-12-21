@@ -18,7 +18,7 @@ import {
 import { uploadToS3, getPresignedUrl } from '../utils/uploadToS3';
 import { IUserDocument } from '../types/user.type';
 import { PaginationResult } from '../types/pagination.type';
-import { IDoctorDocument } from '../types/doctor.type';
+import { DoctorFilter } from '../types/user.type';
 import { GetDoctorsQueryDTO } from '../dtos/user.dtos/user.dto';
 import { VerificationStatus } from '../dtos/doctor.dto/doctor.dto';
 
@@ -141,45 +141,57 @@ export class UserService implements IUserService {
   getDoctors = async (
     query: GetDoctorsQueryDTO,
   ): Promise<PaginationResult<DoctorListResponseDTO>> => {
-    const { page, limit, search, specialty, minRating, sortBy, sortOrder } =
-      query;
+const {
+  page,
+  limit,
+  search,
+  specialty,
+  minRating,
+  sortBy,
+  sortOrder,
+  hasSlots,
+} = query;
 
-    console.log('Query received in service:', query);
+    const rating = Number.isNaN(minRating) ? undefined : minRating;
 
     this._logger.info(`Fetching doctors list - Page: ${page}, Limit: ${limit}`);
+    console.log('Get Doctors Query:', query); 
 
     const { skip } = calculatePagination(page, limit);
 
-    const filter: any = {
+    const filter: DoctorFilter = {
       isActive: true,
       verificationStatus: VerificationStatus.Approved,
     };
 
-    if (query.hasSlots) {
+    if (hasSlots) {
       filter.hasSlots = true;
     }
 
-    if (specialty) {
-      filter.specialty = specialty;
+    if (specialty?.trim()) {
+      filter.specialty = specialty.trim();
     }
 
-    const sort: any = {};
+
+   if(rating !== undefined) {
+      filter.minRating = rating;
+    }
 
     const sortMap: Record<string, string> = {
       rating: 'ratingAvg',
       fee: 'VideoFees',
       specialty: 'specialty',
+      experience: 'experience',
+      name: 'name',
     };
 
-    if (minRating) {
-      filter.minRating = minRating;
+    const sort: Record<string, 1 | -1> = {};
+    if (sortBy) {
+      sort[sortMap[sortBy] || sortBy] = sortOrder === 'asc' ? 1 : -1;
     }
 
-    if (sortBy) {
-      filter.sort = {
-        [sortMap[sortBy] || sortBy]: sortOrder === 'asc' ? 1 : -1,
-      };
-    }
+    filter.sort = sort;
+
 
     const { doctors, total } = await this._doctorRepository.getAllDoctors(
       skip,
@@ -203,25 +215,10 @@ export class UserService implements IUserService {
       }),
     );
 
-    let filteredDoctors = doctorDTOs.filter(
+    const filteredDoctors = doctorDTOs.filter(
       (doc): doc is DoctorListResponseDTO => doc !== null,
     );
 
-    // Search by doctor name
-    if (query.search) {
-      const search = query.search.toLowerCase();
-
-      filteredDoctors = filteredDoctors.filter((doctor) =>
-        doctor.name.toLowerCase().includes(search),
-      );
-    }
-
-    // Rating filter
-    if (query.minRating) {
-      filteredDoctors = filteredDoctors.filter(
-        (doctor) => doctor.rating >= query.minRating!,
-      );
-    }
 
     return buildPaginatedResponse(filteredDoctors, total, page, limit);
   };

@@ -16,7 +16,7 @@ class PatientService {
 
     async updateProfile(data: any) {
         try {
-            const response = await axiosInstance.put(`${this.BASE_URL}/profile`, data);
+            const response = await axiosInstance.put(`${this.BASE_URL}/update-me`, data);
             return response.data;
         } catch (error: any) {
             console.error("[PatientService] updateProfile error:", error?.response?.data || error?.message);

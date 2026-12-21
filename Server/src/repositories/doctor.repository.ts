@@ -10,6 +10,7 @@ import { IDoctorRepository } from './interface/IDoctor.repository';
 import { IUserDocument } from '../types/user.type';
 import { VerificationStatus } from '../dtos/doctor.dto/doctor.dto';
 import { BaseRepository } from './base.repository';
+import { FilterDoctor } from '../types/user.type';
 import DoctorScheduleModel from '../models/doctorSchedule.model';
 import UserModel from '../models/user.model';
 
@@ -53,17 +54,11 @@ export class DoctorRepository
   async getAllDoctors(
     skip: number,
     limit: number,
-    filter?: {
-      specialty?: string | undefined;
-      search?: string | undefined;
-      verificationStatus?: string | undefined;
-      isActive?: boolean | undefined;
-      sort?: Record<string, 1 | -1> | undefined;
-      minExperience?: number | undefined;
-      minRating?: number | undefined;
-    },
+    filter?: FilterDoctor,
   ): Promise<{ doctors: IDoctorDocument[]; total: number }> {
     const query: Record<string, unknown> = {};
+    console.log('Mongo Query:', query);
+    console.log('Mongo Sort:', filter?.sort);
     if (filter) {
       if (filter.verificationStatus) {
         query.verificationStatus = filter.verificationStatus;

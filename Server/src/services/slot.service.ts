@@ -23,6 +23,7 @@ import {
 import { IDGenerator } from '../utils/idGenerator.utils';
 
 import { ILoggerService } from './interface/ILogger.service';
+import { DateTime } from 'luxon';
 
 export class SlotService implements ISlotService {
   constructor(
@@ -103,11 +104,11 @@ export class SlotService implements ISlotService {
     return this._mapToResponseDTO(schedule);
   }
 
+
   async getScheduleByDoctorId(
     doctorId: string,
   ): Promise<ScheduleResponseDTO | null> {
     this._logger.debug('Fetching schedule by doctor ID', { doctorId });
-
     const schedule = await this._slotRepository.findByDoctorId(doctorId);
     if (!schedule) {
       return null;
@@ -125,7 +126,6 @@ export class SlotService implements ISlotService {
       this._logger.warn('Invalid userId provided', { userId });
       return null;
     }
-
     const doctor = await this._doctorRepository.findByUserId(userId);
     if (!doctor) {
       this._logger.warn('Doctor not found for userId', { userId });
@@ -487,8 +487,12 @@ export class SlotService implements ISlotService {
       throw new NotFoundError(MESSAGES.DOCTOR_NOT_FOUND);
     }
 
+    console.log(data, "data")
+
+
     const doctorId = doctor._id.toString();
     let existingSchedule = await this._slotRepository.findByDoctorId(doctorId);
+
 
     if (!existingSchedule) {
       this._logger.info('No existing schedule found, creating one for doctor', {
@@ -520,39 +524,31 @@ export class SlotService implements ISlotService {
       );
     }
 
-    const partsStart = data.startTime.split(':').map(Number);
-    const partsEnd = data.endTime.split(':').map(Number);
-    const startHours = partsStart[0] ?? 0;
-    const startMinutes = partsStart[1] ?? 0;
-    const endHours = partsEnd[0] ?? 0;
-    const endMinutes = partsEnd[1] ?? 0;
-    if (
-      isNaN(startHours) ||
-      isNaN(startMinutes) ||
-      isNaN(endHours) ||
-      isNaN(endMinutes)
-    ) {
+    const start = DateTime.fromFormat(data.startTime, 'HH:mm');
+    let end = DateTime.fromFormat(data.endTime, 'HH:mm');
+
+    if(!start.isValid || !end.isValid) {
       throw new AppError(
         MESSAGES.INVALID_SLOT_TIME_FORMAT,
         HttpStatus.BAD_REQUEST,
       );
     }
-    const startTotal = startHours * 60 + startMinutes;
-    const endTotal = endHours * 60 + endMinutes;
 
-    if (startTotal >= endTotal) {
-      throw new AppError(
-        'Start time must be before end time',
-        HttpStatus.BAD_REQUEST,
-      );
+    if (end <= start) {
+      end = end.plus({ days: 1 });
     }
 
-    if (endTotal - startTotal < 15) {
+    const duration = end.diff(start, 'minutes').minutes;
+
+    if (duration <= 15) {
       throw new AppError(
-        'Slot duration must be at least 15 minutes',
+        'Slot duration must be greater than 15 minutes',
         HttpStatus.BAD_REQUEST,
-      );
+      )
     }
+
+    const startTotal = start.hour * 60 + start.minute;
+    const endTotal = end.hour * 60 + end.minute;
 
     data.days.forEach((day) => {
       const daySchedule = existingSchedule.weeklySchedule.find(
@@ -610,12 +606,13 @@ export class SlotService implements ISlotService {
         }
 
         if (hasOverlap) {
-          overlappingDays.push(day);
+          throw new AppError(
+            `Slot already exists for ${day}. Please choose different times or skip overlapping days.`,
+            HttpStatus.BAD_REQUEST,
+          );
         } else {
           nonOverlappingDays.push(day);
         }
-      } else {
-        nonOverlappingDays.push(day);
       }
     });
 

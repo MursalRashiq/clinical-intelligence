@@ -22,7 +22,7 @@ const config: Linter.FlatConfig[] = [
     rules: {
       'no-console': 'off',
       '@typescript-eslint/no-unused-vars': 'warn',
-      '@typescript-eslint/no-explicit-any': 'warn',
+      '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/no-namespace': ['error', { allowDeclarations: true }],
     },
   },

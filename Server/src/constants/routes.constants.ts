@@ -14,7 +14,7 @@ export const USER_ROUTES = {
   ME: '/me',
   DOCTORS: '/doctors',
   DOCTOR_DETAILS: '/doctors/:id',
-  UPDATE_PROFILE: '/update-profile',
+  UPDATE_PROFILE: '/update-me',
   DELETE_PROFILE: '/delete-profile',
 };
 

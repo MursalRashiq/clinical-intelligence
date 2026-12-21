@@ -33,10 +33,6 @@ router.put(
 );
 router.get(
   USER_ROUTES.DOCTORS,
-  (req, res, next) => {
-    console.log('DOCTORS route hit');
-    next();
-  },
   authMiddleware,
   checkUserBlocked,
   userController.getDoctors,
