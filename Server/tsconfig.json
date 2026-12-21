@@ -2,6 +2,7 @@
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     // File Layout
+<<<<<<< HEAD
     "rootDir": "./src",
     "outDir": "./dist",
     "module": "CommonJS",
@@ -9,6 +10,15 @@
     "esModuleInterop": true,
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
+=======
+     "rootDir": "./src",
+     "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "commonjs",
+    "target": "es2020",
+>>>>>>> 8bef7cb63bc6571ac12722966020b84a8f11a993
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],
@@ -40,5 +50,12 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
+<<<<<<< HEAD
   }
+=======
+    "esModuleInterop": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "eslint.config.mts"]
+>>>>>>> 8bef7cb63bc6571ac12722966020b84a8f11a993
 }
